@@ -1,4 +1,5 @@
 import allure
+from data import OrderPageData
 from pages.account_page import AccountPage
 from pages.order_page import OrderFeedPage
 from pages.login_page import LoginPage
@@ -13,7 +14,7 @@ class TestOrderFeedPage:
         main_page.get_feed()
         order_feed_page = OrderFeedPage(driver)
         order_feed_page.click_to_order()
-        expected_result = 'Cостав'
+        expected_result = OrderPageData.MODAL_WINDOW_DETAILS_TEXT
 
         assert order_feed_page.get_order_details_text() == expected_result
 

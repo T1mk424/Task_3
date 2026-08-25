@@ -1,5 +1,6 @@
 import allure
 import urls
+from data import AccountPageData
 from pages.account_page import AccountPage
 from pages.main_page import MainPage
 from pages.login_page import LoginPage
@@ -17,7 +18,7 @@ class TestAccountPage:
         account_page = AccountPage(driver)
         account_page.close_modal_for_ff()
         main_page.click_account_button()
-        expected_result = 'Выход'
+        expected_result = AccountPageData.LOGOUT_BUTTON_TEXT
 
         assert account_page.check_logout_button() == expected_result
 
@@ -47,6 +48,6 @@ class TestAccountPage:
         account_page.close_modal_for_ff()
         main_page.click_account_button()
         account_page.logout_from_account()
-        expected_result = 'Войти'
+        expected_result = AccountPageData.LOGIN_BUTTON_TEXT
 
         assert login_page.get_login_button_from_login_page() == expected_result

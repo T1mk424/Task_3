@@ -1,4 +1,5 @@
 import allure
+from data import MainPageData
 from pages.account_page import AccountPage
 from pages.main_page import MainPage
 from pages.login_page import LoginPage
@@ -18,7 +19,7 @@ class TestMainPage:
         account_page.close_modal_for_ff()
         main_page.click_account_button()
         main_page.click_constructor_link()
-        expected_result = 'Соберите бургер'
+        expected_result = MainPageData.CONSTRUCTOR_ORDER_BUTTON_TEXT
 
         assert main_page.check_constructor_title() == expected_result
 
@@ -35,7 +36,7 @@ class TestMainPage:
         main_page.get_feed()
         main_page.get_feed()
         order_feed_page = OrderFeedPage(driver)
-        expected_result = 'Лента заказов'
+        expected_result = MainPageData.HISTORY_ORDER_BUTTON_TEXT
 
         assert order_feed_page.check_feed_title_text() == expected_result
 
@@ -43,7 +44,7 @@ class TestMainPage:
     def test_ingredient_details_modal_opened(self, driver):
         main_page = MainPage(driver)
         main_page.get_ingredient_details()
-        expected_result = 'Детали ингредиента'
+        expected_result = MainPageData.INGRIDIENT_DETAILS_OPENED_BUTTON_TEXT
 
         assert main_page.check_ingredient_title_text() == expected_result
 
@@ -52,7 +53,7 @@ class TestMainPage:
         main_page = MainPage(driver)
         main_page.get_ingredient_details()
         main_page.close_ingredient_details_modal()
-        expected_result = 'Соусы'
+        expected_result = MainPageData.INGRIDIENT_DETAILS_CLOSED_TEXT
 
         assert main_page.check_ingredient_details_modal_closed() == expected_result
 
@@ -74,6 +75,6 @@ class TestMainPage:
         login_page = LoginPage(driver)
         login_page.user_login(email, password)
         main_page.make_order()
-        expected_result = 'идентификатор заказа'
+        expected_result = MainPageData.ORDER_ID_FOR_AUTH_USER_TEXT
 
         assert main_page.check_order_id_text() == expected_result

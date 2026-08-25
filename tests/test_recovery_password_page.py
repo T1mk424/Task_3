@@ -1,4 +1,5 @@
 import allure
+from data import RecoveryPasswordPage
 from pages.password_recovery_page import PasswordRecoveryPage
 from pages.main_page import MainPage
 from pages.login_page import LoginPage
@@ -14,7 +15,7 @@ class TestPasswordRecoveryPage:
         login_page = LoginPage(driver)
         login_page.click_to_recovery_password_link()
         password_recovery_page.enter_email_to_recovery_password()
-        expected_result = 'Пароль'
+        expected_result = RecoveryPasswordPage.PASSWORD_WINDOW_TEXT
 
         assert password_recovery_page.check_password_recovery_field() == expected_result
 
