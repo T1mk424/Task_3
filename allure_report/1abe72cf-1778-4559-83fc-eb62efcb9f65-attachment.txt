@@ -1,0 +1,22 @@
+Error closing modal: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7fccdabb5+151b5]
+	chromedriver!GetHandleVerifier [0x7ff7fccdac10+15210]
+	chromedriver!(No symbol) [0x7ff7fc805d6d]
+	chromedriver!(No symbol) [0x7ff7fc861289]
+	chromedriver!(No symbol) [0x7ff7fc86158c]
+	chromedriver!(No symbol) [0x7ff7fc8b2027]
+	chromedriver!(No symbol) [0x7ff7fc8aec0b]
+	chromedriver!(No symbol) [0x7ff7fc8537cc]
+	chromedriver!(No symbol) [0x7ff7fc8546f3]
+	chromedriver!GetHandleVerifier [0x7ff7fd2fb79b+635d9b]
+	chromedriver!GetHandleVerifier [0x7ff7fd2f5ac6+6300c6]
+	chromedriver!GetHandleVerifier [0x7ff7fd31bcee+6562ee]
+	chromedriver!GetHandleVerifier [0x7ff7fccf8ffe+335fe]
+	chromedriver!GetHandleVerifier [0x7ff7fcd0147c+3ba7c]
+	chromedriver!GetHandleVerifier [0x7ff7fcce4d64+1f364]
+	chromedriver!GetHandleVerifier [0x7ff7fcce4ef4+1f4f4]
+	chromedriver!GetHandleVerifier [0x7ff7fccc7d97+2397]
+	KERNEL32!BaseThreadInitThunk [0x7ffdbb9cccb7+17]
+	ntdll!RtlUserThreadStart [0x7ffdbd16ad6c+2c]
+
